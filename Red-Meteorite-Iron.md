@@ -1,8 +1,6 @@
 The **Red Meteorite Iron** is a custom metal of GalactiPack. It has three forms: Raw, Ingot and Plate.
 
 
-***
-
 # Obtaining
 
 ## Mining
@@ -15,7 +13,6 @@ In a **[Furnace](https://github.com/PiggyPigCute/GalactiPack/wiki/Smelting-Recip
 
 In a **[Blast Furnace](https://github.com/PiggyPigCute/GalactiPack/wiki/Smelting-Recipes)** (not in a Furnace), you can smelt Meteoric Ingots into [Plates](https://github.com/PiggyPigCute/GalactiPack/wiki/Plates)
 
-***
 
 # Usage
 
