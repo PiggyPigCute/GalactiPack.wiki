@@ -6,7 +6,7 @@ They are different plates (Copper, Iron, Gold...) made pressing ingots in a Blas
 
 ## Smelting
 
-In a **Blast Furnace**, you can smelt ingots into plates :
+In a **[Blast Furnace](https://github.com/PiggyPigCute/GalactiPack/wiki/Smelting-Recipes)**, you can smelt ingots into plates :
 
 * Copper Ingot  →  Copper Plate
 * Iron Ingot  →  Iron Plate
