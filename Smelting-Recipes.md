@@ -6,12 +6,12 @@ The GalactiPack DataPack allows you to make new smelting recipes with Furnace, B
 
 * Raw Red Meteoric Iron  →  Red Meteoric Iron Ingot
 
-Some GalactiPack recipes can be made in the Blast Furnace, but not in the Furnace (like the [https://github.com/PiggyPigCute/GalactiPack/wiki/Plates](plates).
+Some GalactiPack recipes can be made in the Blast Furnace, but not in the Furnace (like the [Plates](https://github.com/PiggyPigCute/GalactiPack/wiki/Plates)).
 
 ***
 
 # Blast Furnace Recipes
 
-* Copper Ingot  →  [https://github.com/PiggyPigCute/GalactiPack/wiki/Plates](Copper Plate)
-* Iron Ingot  →  [https://github.com/PiggyPigCute/GalactiPack/wiki/Plates](Iron Plate)
-* Gold Ingot  →  [https://github.com/PiggyPigCute/GalactiPack/wiki/Plates](Gold Plate)
+* Copper Ingot  →  [Copper Plate](https://github.com/PiggyPigCute/GalactiPack/wiki/Plates)
+* Iron Ingot  →  [Iron Plate](https://github.com/PiggyPigCute/GalactiPack/wiki/Plates)
+* Gold Ingot  →  [Gold Plate](https://github.com/PiggyPigCute/GalactiPack/wiki/Plates)
